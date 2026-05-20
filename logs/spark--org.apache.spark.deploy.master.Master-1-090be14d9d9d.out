@@ -1,0 +1,549 @@
+/opt/spark/bin/load-spark-env.sh: line 68: ps: command not found
+Spark Command: /usr/lib/jvm/java-17-openjdk-amd64/bin/java -cp /opt/spark/conf/:/opt/spark/jars/* -Xmx1g org.apache.spark.deploy.master.Master --host spark-master --port 7077 --webui-port 8080
+========================================
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/04/16 19:33:50 INFO Master: Started daemon with process name: 15@090be14d9d9d
+26/04/16 19:33:50 INFO SignalUtils: Registering signal handler for TERM
+26/04/16 19:33:50 INFO SignalUtils: Registering signal handler for HUP
+26/04/16 19:33:50 INFO SignalUtils: Registering signal handler for INT
+26/04/16 19:33:51 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/04/16 19:33:51 INFO SecurityManager: Changing view acls to: root
+26/04/16 19:33:51 INFO SecurityManager: Changing modify acls to: root
+26/04/16 19:33:51 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 19:33:51 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 19:33:51 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 19:33:52 INFO Utils: Successfully started service 'sparkMaster' on port 7077.
+26/04/16 19:33:52 INFO Master: Starting Spark master at spark://spark-master:7077
+26/04/16 19:33:52 INFO Master: Running Spark version 3.5.0
+26/04/16 19:33:52 INFO JettyUtils: Start Jetty 0.0.0.0:8080 for MasterUI
+26/04/16 19:33:52 INFO Utils: Successfully started service 'MasterUI' on port 8080.
+26/04/16 19:33:52 INFO MasterWebUI: Bound MasterWebUI to 0.0.0.0, and started at http://090be14d9d9d:8080
+26/04/16 19:33:52 INFO Master: I have been elected leader! New state: ALIVE
+26/04/16 19:33:53 INFO Master: Registering worker 172.19.0.3:36805 with 20 cores, 6.6 GiB RAM
+26/04/16 19:57:15 INFO Master: Registering app EXTRACT
+26/04/16 19:57:15 INFO Master: Registered app EXTRACT with ID app-20260416195715-0000
+26/04/16 19:57:15 INFO Master: Start scheduling for app app-20260416195715-0000 with rpId: 0
+26/04/16 19:57:15 INFO Master: Launching executor app-20260416195715-0000/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 19:57:15 INFO Master: Start scheduling for app app-20260416195715-0000 with rpId: 0
+26/04/16 19:57:16 INFO Master: Received unregister request from application app-20260416195715-0000
+26/04/16 19:57:16 INFO Master: Removing app app-20260416195715-0000
+26/04/16 19:57:16 INFO Master: 172.19.0.8:45336 got disassociated, removing it.
+26/04/16 19:57:16 INFO Master: 99aa01afe42b:36119 got disassociated, removing it.
+26/04/16 19:57:16 WARN Master: Got status update for unknown executor app-20260416195715-0000/0
+26/04/16 20:00:17 INFO Master: Registering app EXTRACT
+26/04/16 20:00:17 INFO Master: Registered app EXTRACT with ID app-20260416200017-0001
+26/04/16 20:00:17 INFO Master: Start scheduling for app app-20260416200017-0001 with rpId: 0
+26/04/16 20:00:17 INFO Master: Launching executor app-20260416200017-0001/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:00:17 INFO Master: Start scheduling for app app-20260416200017-0001 with rpId: 0
+26/04/16 20:00:18 INFO Master: Received unregister request from application app-20260416200017-0001
+26/04/16 20:00:18 INFO Master: Removing app app-20260416200017-0001
+26/04/16 20:00:18 WARN Master: Got status update for unknown executor app-20260416200017-0001/0
+26/04/16 20:00:18 INFO Master: 172.19.0.8:57710 got disassociated, removing it.
+26/04/16 20:00:18 INFO Master: 99aa01afe42b:35011 got disassociated, removing it.
+26/04/16 20:01:13 INFO Master: Registering app EXTRACT
+26/04/16 20:01:13 INFO Master: Registered app EXTRACT with ID app-20260416200113-0002
+26/04/16 20:01:13 INFO Master: Start scheduling for app app-20260416200113-0002 with rpId: 0
+26/04/16 20:01:13 INFO Master: Launching executor app-20260416200113-0002/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:01:13 INFO Master: Start scheduling for app app-20260416200113-0002 with rpId: 0
+26/04/16 20:01:14 INFO Master: Received unregister request from application app-20260416200113-0002
+26/04/16 20:01:14 INFO Master: Removing app app-20260416200113-0002
+26/04/16 20:01:14 INFO Master: 172.19.0.8:53832 got disassociated, removing it.
+26/04/16 20:01:14 INFO Master: 99aa01afe42b:32861 got disassociated, removing it.
+26/04/16 20:01:14 WARN Master: Got status update for unknown executor app-20260416200113-0002/0
+26/04/16 20:04:44 INFO Master: Registering app EXTRACT
+26/04/16 20:04:44 INFO Master: Registered app EXTRACT with ID app-20260416200444-0003
+26/04/16 20:04:44 INFO Master: Start scheduling for app app-20260416200444-0003 with rpId: 0
+26/04/16 20:04:44 INFO Master: Launching executor app-20260416200444-0003/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:04:44 INFO Master: Start scheduling for app app-20260416200444-0003 with rpId: 0
+26/04/16 20:04:51 INFO Master: Received unregister request from application app-20260416200444-0003
+26/04/16 20:04:51 INFO Master: Removing app app-20260416200444-0003
+26/04/16 20:04:51 INFO Master: 172.19.0.8:59002 got disassociated, removing it.
+26/04/16 20:04:51 INFO Master: 99aa01afe42b:37405 got disassociated, removing it.
+26/04/16 20:04:51 WARN Master: Got status update for unknown executor app-20260416200444-0003/0
+26/04/16 20:09:45 INFO Master: Registering app EXTRACT
+26/04/16 20:09:45 INFO Master: Registered app EXTRACT with ID app-20260416200945-0004
+26/04/16 20:09:45 INFO Master: Start scheduling for app app-20260416200945-0004 with rpId: 0
+26/04/16 20:09:45 INFO Master: Launching executor app-20260416200945-0004/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:09:46 INFO Master: Start scheduling for app app-20260416200945-0004 with rpId: 0
+26/04/16 20:09:51 INFO Master: Received unregister request from application app-20260416200945-0004
+26/04/16 20:09:51 INFO Master: Removing app app-20260416200945-0004
+26/04/16 20:09:51 INFO Master: 172.19.0.8:55808 got disassociated, removing it.
+26/04/16 20:09:51 INFO Master: 99aa01afe42b:43345 got disassociated, removing it.
+26/04/16 20:09:51 WARN Master: Got status update for unknown executor app-20260416200945-0004/0
+26/04/16 20:11:34 INFO Master: Registering app EXTRACT
+26/04/16 20:11:34 INFO Master: Registered app EXTRACT with ID app-20260416201134-0005
+26/04/16 20:11:34 INFO Master: Start scheduling for app app-20260416201134-0005 with rpId: 0
+26/04/16 20:11:34 INFO Master: Launching executor app-20260416201134-0005/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:11:34 INFO Master: Start scheduling for app app-20260416201134-0005 with rpId: 0
+26/04/16 20:11:40 INFO Master: Received unregister request from application app-20260416201134-0005
+26/04/16 20:11:40 INFO Master: Removing app app-20260416201134-0005
+26/04/16 20:11:40 INFO Master: 172.19.0.8:41248 got disassociated, removing it.
+26/04/16 20:11:40 INFO Master: 99aa01afe42b:45807 got disassociated, removing it.
+26/04/16 20:11:40 WARN Master: Got status update for unknown executor app-20260416201134-0005/0
+26/04/16 20:13:19 INFO Master: Registering app EXTRACT
+26/04/16 20:13:19 INFO Master: Registered app EXTRACT with ID app-20260416201319-0006
+26/04/16 20:13:19 INFO Master: Start scheduling for app app-20260416201319-0006 with rpId: 0
+26/04/16 20:13:19 INFO Master: Launching executor app-20260416201319-0006/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:13:19 INFO Master: Start scheduling for app app-20260416201319-0006 with rpId: 0
+26/04/16 20:13:26 INFO Master: Received unregister request from application app-20260416201319-0006
+26/04/16 20:13:26 INFO Master: Removing app app-20260416201319-0006
+26/04/16 20:13:26 INFO Master: 172.19.0.8:46414 got disassociated, removing it.
+26/04/16 20:13:26 INFO Master: 99aa01afe42b:40351 got disassociated, removing it.
+26/04/16 20:13:26 WARN Master: Got status update for unknown executor app-20260416201319-0006/0
+26/04/16 20:16:33 INFO Master: Registering app EXTRACT
+26/04/16 20:16:33 INFO Master: Registered app EXTRACT with ID app-20260416201633-0007
+26/04/16 20:16:33 INFO Master: Start scheduling for app app-20260416201633-0007 with rpId: 0
+26/04/16 20:16:33 INFO Master: Launching executor app-20260416201633-0007/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:16:33 INFO Master: Start scheduling for app app-20260416201633-0007 with rpId: 0
+26/04/16 20:16:39 INFO Master: Received unregister request from application app-20260416201633-0007
+26/04/16 20:16:39 INFO Master: Removing app app-20260416201633-0007
+26/04/16 20:16:39 INFO Master: 172.19.0.8:36430 got disassociated, removing it.
+26/04/16 20:16:39 INFO Master: 99aa01afe42b:34325 got disassociated, removing it.
+26/04/16 20:16:40 WARN Master: Got status update for unknown executor app-20260416201633-0007/0
+26/04/16 20:25:07 INFO Master: Registering app EXTRACT
+26/04/16 20:25:07 INFO Master: Registered app EXTRACT with ID app-20260416202507-0008
+26/04/16 20:25:07 INFO Master: Start scheduling for app app-20260416202507-0008 with rpId: 0
+26/04/16 20:25:07 INFO Master: Launching executor app-20260416202507-0008/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:25:07 INFO Master: Start scheduling for app app-20260416202507-0008 with rpId: 0
+26/04/16 20:25:18 INFO Master: Received unregister request from application app-20260416202507-0008
+26/04/16 20:25:18 INFO Master: Removing app app-20260416202507-0008
+26/04/16 20:25:18 INFO Master: 172.19.0.8:34590 got disassociated, removing it.
+26/04/16 20:25:18 INFO Master: 99aa01afe42b:41817 got disassociated, removing it.
+26/04/16 20:25:18 WARN Master: Got status update for unknown executor app-20260416202507-0008/0
+26/04/16 20:27:40 INFO Master: Registering app EXTRACT
+26/04/16 20:27:40 INFO Master: Registered app EXTRACT with ID app-20260416202740-0009
+26/04/16 20:27:40 INFO Master: Start scheduling for app app-20260416202740-0009 with rpId: 0
+26/04/16 20:27:40 INFO Master: Launching executor app-20260416202740-0009/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:27:40 INFO Master: Start scheduling for app app-20260416202740-0009 with rpId: 0
+26/04/16 20:27:51 INFO Master: Received unregister request from application app-20260416202740-0009
+26/04/16 20:27:51 INFO Master: Removing app app-20260416202740-0009
+26/04/16 20:27:51 INFO Master: 172.19.0.8:56416 got disassociated, removing it.
+26/04/16 20:27:51 INFO Master: 99aa01afe42b:33827 got disassociated, removing it.
+26/04/16 20:27:51 WARN Master: Got status update for unknown executor app-20260416202740-0009/0
+26/04/16 20:29:32 INFO Master: Registering app EXTRACT
+26/04/16 20:29:32 INFO Master: Registered app EXTRACT with ID app-20260416202932-0010
+26/04/16 20:29:32 INFO Master: Start scheduling for app app-20260416202932-0010 with rpId: 0
+26/04/16 20:29:32 INFO Master: Launching executor app-20260416202932-0010/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:29:32 INFO Master: Start scheduling for app app-20260416202932-0010 with rpId: 0
+26/04/16 20:29:42 INFO Master: Received unregister request from application app-20260416202932-0010
+26/04/16 20:29:42 INFO Master: Removing app app-20260416202932-0010
+26/04/16 20:29:42 INFO Master: 172.19.0.8:51914 got disassociated, removing it.
+26/04/16 20:29:42 INFO Master: 99aa01afe42b:38453 got disassociated, removing it.
+26/04/16 20:29:42 WARN Master: Got status update for unknown executor app-20260416202932-0010/0
+26/04/16 20:30:45 INFO Master: Registering app EXTRACT
+26/04/16 20:30:45 INFO Master: Registered app EXTRACT with ID app-20260416203045-0011
+26/04/16 20:30:45 INFO Master: Start scheduling for app app-20260416203045-0011 with rpId: 0
+26/04/16 20:30:45 INFO Master: Launching executor app-20260416203045-0011/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:30:45 INFO Master: Start scheduling for app app-20260416203045-0011 with rpId: 0
+26/04/16 20:30:56 INFO Master: Received unregister request from application app-20260416203045-0011
+26/04/16 20:30:56 INFO Master: Removing app app-20260416203045-0011
+26/04/16 20:30:56 INFO Master: 172.19.0.8:55018 got disassociated, removing it.
+26/04/16 20:30:56 INFO Master: 99aa01afe42b:44705 got disassociated, removing it.
+26/04/16 20:30:56 WARN Master: Got status update for unknown executor app-20260416203045-0011/0
+26/04/16 20:43:22 INFO Master: Registering app EXTRACT
+26/04/16 20:43:22 INFO Master: Registered app EXTRACT with ID app-20260416204322-0012
+26/04/16 20:43:22 INFO Master: Start scheduling for app app-20260416204322-0012 with rpId: 0
+26/04/16 20:43:22 INFO Master: Launching executor app-20260416204322-0012/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:43:22 INFO Master: Start scheduling for app app-20260416204322-0012 with rpId: 0
+26/04/16 20:43:34 INFO Master: Received unregister request from application app-20260416204322-0012
+26/04/16 20:43:34 INFO Master: Removing app app-20260416204322-0012
+26/04/16 20:43:34 INFO Master: 172.19.0.8:33310 got disassociated, removing it.
+26/04/16 20:43:34 INFO Master: 99aa01afe42b:44627 got disassociated, removing it.
+26/04/16 20:43:34 WARN Master: Got status update for unknown executor app-20260416204322-0012/0
+26/04/16 20:46:34 INFO Master: Registering app EXTRACT
+26/04/16 20:46:34 INFO Master: Registered app EXTRACT with ID app-20260416204634-0013
+26/04/16 20:46:34 INFO Master: Start scheduling for app app-20260416204634-0013 with rpId: 0
+26/04/16 20:46:34 INFO Master: Launching executor app-20260416204634-0013/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:46:34 INFO Master: Start scheduling for app app-20260416204634-0013 with rpId: 0
+26/04/16 20:46:45 INFO Master: Received unregister request from application app-20260416204634-0013
+26/04/16 20:46:45 INFO Master: Removing app app-20260416204634-0013
+26/04/16 20:46:45 INFO Master: 172.19.0.8:33726 got disassociated, removing it.
+26/04/16 20:46:45 INFO Master: 99aa01afe42b:42477 got disassociated, removing it.
+26/04/16 20:46:45 WARN Master: Got status update for unknown executor app-20260416204634-0013/0
+26/04/16 20:46:49 INFO Master: Registering app TRANSFORM_BLINKIT
+26/04/16 20:46:49 INFO Master: Registered app TRANSFORM_BLINKIT with ID app-20260416204649-0014
+26/04/16 20:46:49 INFO Master: Start scheduling for app app-20260416204649-0014 with rpId: 0
+26/04/16 20:46:49 INFO Master: Launching executor app-20260416204649-0014/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:46:49 INFO Master: Start scheduling for app app-20260416204649-0014 with rpId: 0
+26/04/16 20:46:55 INFO Master: Received unregister request from application app-20260416204649-0014
+26/04/16 20:46:55 INFO Master: Removing app app-20260416204649-0014
+26/04/16 20:46:55 INFO Master: 172.19.0.8:44352 got disassociated, removing it.
+26/04/16 20:46:55 INFO Master: 99aa01afe42b:36279 got disassociated, removing it.
+26/04/16 20:46:56 WARN Master: Got status update for unknown executor app-20260416204649-0014/0
+26/04/16 20:55:44 INFO Master: Registering app EXTRACT
+26/04/16 20:55:44 INFO Master: Registered app EXTRACT with ID app-20260416205544-0015
+26/04/16 20:55:44 INFO Master: Start scheduling for app app-20260416205544-0015 with rpId: 0
+26/04/16 20:55:44 INFO Master: Launching executor app-20260416205544-0015/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:55:44 INFO Master: Start scheduling for app app-20260416205544-0015 with rpId: 0
+26/04/16 20:55:55 INFO Master: Received unregister request from application app-20260416205544-0015
+26/04/16 20:55:55 INFO Master: Removing app app-20260416205544-0015
+26/04/16 20:55:55 INFO Master: 172.19.0.8:54574 got disassociated, removing it.
+26/04/16 20:55:55 INFO Master: 99aa01afe42b:40197 got disassociated, removing it.
+26/04/16 20:55:55 WARN Master: Got status update for unknown executor app-20260416205544-0015/0
+26/04/16 20:56:01 INFO Master: Registering app TRANSFORM_BLINKIT
+26/04/16 20:56:01 INFO Master: Registered app TRANSFORM_BLINKIT with ID app-20260416205601-0016
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0016 with rpId: 0
+26/04/16 20:56:01 INFO Master: Launching executor app-20260416205601-0016/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:56:01 INFO Master: Registering app TRANSFORM_NYKAA
+26/04/16 20:56:01 INFO Master: Registered app TRANSFORM_NYKAA with ID app-20260416205601-0017
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0016 with rpId: 0
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0017 with rpId: 0
+26/04/16 20:56:01 INFO Master: Registering app TRANSFORM_ZEPTO
+26/04/16 20:56:01 INFO Master: Registered app TRANSFORM_ZEPTO with ID app-20260416205601-0018
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0016 with rpId: 0
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0017 with rpId: 0
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0018 with rpId: 0
+26/04/16 20:56:01 INFO Master: Registering app TRANSFORM_MYNTRA
+26/04/16 20:56:01 INFO Master: Registered app TRANSFORM_MYNTRA with ID app-20260416205601-0019
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0016 with rpId: 0
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0017 with rpId: 0
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0018 with rpId: 0
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0019 with rpId: 0
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0016 with rpId: 0
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0017 with rpId: 0
+26/04/16 20:56:01 INFO Master: Start scheduling for app app-20260416205601-0018 with rpId: 0
+26/04/16 20:56:02 INFO Master: Start scheduling for app app-20260416205601-0019 with rpId: 0
+26/04/16 20:56:11 INFO Master: Received unregister request from application app-20260416205601-0016
+26/04/16 20:56:11 INFO Master: Removing app app-20260416205601-0016
+26/04/16 20:56:11 INFO Master: Start scheduling for app app-20260416205601-0017 with rpId: 0
+26/04/16 20:56:11 INFO Master: Launching executor app-20260416205601-0017/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:56:11 INFO Master: Start scheduling for app app-20260416205601-0018 with rpId: 0
+26/04/16 20:56:11 INFO Master: Start scheduling for app app-20260416205601-0019 with rpId: 0
+26/04/16 20:56:11 INFO Master: 172.19.0.8:47128 got disassociated, removing it.
+26/04/16 20:56:11 INFO Master: 99aa01afe42b:45567 got disassociated, removing it.
+26/04/16 20:56:11 WARN Master: Got status update for unknown executor app-20260416205601-0016/0
+26/04/16 20:56:12 INFO Master: Start scheduling for app app-20260416205601-0017 with rpId: 0
+26/04/16 20:56:12 INFO Master: Start scheduling for app app-20260416205601-0018 with rpId: 0
+26/04/16 20:56:12 INFO Master: Start scheduling for app app-20260416205601-0019 with rpId: 0
+26/04/16 20:56:16 INFO Master: Received unregister request from application app-20260416205601-0017
+26/04/16 20:56:16 INFO Master: Removing app app-20260416205601-0017
+26/04/16 20:56:16 INFO Master: Start scheduling for app app-20260416205601-0018 with rpId: 0
+26/04/16 20:56:16 INFO Master: Launching executor app-20260416205601-0018/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:56:16 INFO Master: Start scheduling for app app-20260416205601-0019 with rpId: 0
+26/04/16 20:56:16 INFO Master: 172.19.0.8:47138 got disassociated, removing it.
+26/04/16 20:56:16 INFO Master: 99aa01afe42b:44305 got disassociated, removing it.
+26/04/16 20:56:16 INFO Master: Start scheduling for app app-20260416205601-0018 with rpId: 0
+26/04/16 20:56:16 INFO Master: Start scheduling for app app-20260416205601-0019 with rpId: 0
+26/04/16 20:56:17 WARN Master: Got status update for unknown executor app-20260416205601-0017/0
+26/04/16 20:56:22 INFO Master: Received unregister request from application app-20260416205601-0018
+26/04/16 20:56:22 INFO Master: Removing app app-20260416205601-0018
+26/04/16 20:56:22 INFO Master: Start scheduling for app app-20260416205601-0019 with rpId: 0
+26/04/16 20:56:22 INFO Master: Launching executor app-20260416205601-0019/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 20:56:22 INFO Master: 172.19.0.8:47148 got disassociated, removing it.
+26/04/16 20:56:22 INFO Master: 99aa01afe42b:33415 got disassociated, removing it.
+26/04/16 20:56:22 WARN Master: Got status update for unknown executor app-20260416205601-0018/0
+26/04/16 20:56:22 INFO Master: Start scheduling for app app-20260416205601-0019 with rpId: 0
+26/04/16 20:56:27 INFO Master: Received unregister request from application app-20260416205601-0019
+26/04/16 20:56:27 INFO Master: Removing app app-20260416205601-0019
+26/04/16 20:56:27 INFO Master: 172.19.0.8:47144 got disassociated, removing it.
+26/04/16 20:56:27 INFO Master: 99aa01afe42b:45149 got disassociated, removing it.
+26/04/16 20:56:27 WARN Master: Got status update for unknown executor app-20260416205601-0019/0
+26/04/16 21:01:29 INFO Master: Registering app EXTRACT
+26/04/16 21:01:29 INFO Master: Registered app EXTRACT with ID app-20260416210129-0020
+26/04/16 21:01:29 INFO Master: Start scheduling for app app-20260416210129-0020 with rpId: 0
+26/04/16 21:01:29 INFO Master: Launching executor app-20260416210129-0020/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:01:29 INFO Master: Start scheduling for app app-20260416210129-0020 with rpId: 0
+26/04/16 21:01:40 INFO Master: Received unregister request from application app-20260416210129-0020
+26/04/16 21:01:40 INFO Master: Removing app app-20260416210129-0020
+26/04/16 21:01:40 INFO Master: 172.19.0.8:33440 got disassociated, removing it.
+26/04/16 21:01:40 INFO Master: 99aa01afe42b:46653 got disassociated, removing it.
+26/04/16 21:01:40 WARN Master: Got status update for unknown executor app-20260416210129-0020/0
+26/04/16 21:01:46 INFO Master: Registering app TRANSFORM_ZEPTO
+26/04/16 21:01:46 INFO Master: Registered app TRANSFORM_ZEPTO with ID app-20260416210146-0021
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0021 with rpId: 0
+26/04/16 21:01:46 INFO Master: Launching executor app-20260416210146-0021/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:01:46 INFO Master: Registering app TRANSFORM_NYKAA
+26/04/16 21:01:46 INFO Master: Registered app TRANSFORM_NYKAA with ID app-20260416210146-0022
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0021 with rpId: 0
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0022 with rpId: 0
+26/04/16 21:01:46 INFO Master: Registering app TRANSFORM_BLINKIT
+26/04/16 21:01:46 INFO Master: Registered app TRANSFORM_BLINKIT with ID app-20260416210146-0023
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0021 with rpId: 0
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0022 with rpId: 0
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0023 with rpId: 0
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0021 with rpId: 0
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0022 with rpId: 0
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0023 with rpId: 0
+26/04/16 21:01:46 INFO Master: Registering app TRANSFORM_MYNTRA
+26/04/16 21:01:46 INFO Master: Registered app TRANSFORM_MYNTRA with ID app-20260416210146-0024
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0021 with rpId: 0
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0022 with rpId: 0
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0023 with rpId: 0
+26/04/16 21:01:46 INFO Master: Start scheduling for app app-20260416210146-0024 with rpId: 0
+26/04/16 21:01:55 INFO Master: Received unregister request from application app-20260416210146-0021
+26/04/16 21:01:55 INFO Master: Removing app app-20260416210146-0021
+26/04/16 21:01:55 INFO Master: Start scheduling for app app-20260416210146-0022 with rpId: 0
+26/04/16 21:01:55 INFO Master: Launching executor app-20260416210146-0022/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:01:55 INFO Master: Start scheduling for app app-20260416210146-0023 with rpId: 0
+26/04/16 21:01:55 INFO Master: Start scheduling for app app-20260416210146-0024 with rpId: 0
+26/04/16 21:01:56 INFO Master: 172.19.0.8:59982 got disassociated, removing it.
+26/04/16 21:01:56 INFO Master: 99aa01afe42b:38175 got disassociated, removing it.
+26/04/16 21:01:56 INFO Master: Start scheduling for app app-20260416210146-0022 with rpId: 0
+26/04/16 21:01:56 INFO Master: Start scheduling for app app-20260416210146-0023 with rpId: 0
+26/04/16 21:01:56 INFO Master: Start scheduling for app app-20260416210146-0024 with rpId: 0
+26/04/16 21:01:56 WARN Master: Got status update for unknown executor app-20260416210146-0021/0
+26/04/16 21:02:01 INFO Master: Received unregister request from application app-20260416210146-0022
+26/04/16 21:02:01 INFO Master: Removing app app-20260416210146-0022
+26/04/16 21:02:01 INFO Master: Start scheduling for app app-20260416210146-0023 with rpId: 0
+26/04/16 21:02:01 INFO Master: Launching executor app-20260416210146-0023/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:02:01 INFO Master: Start scheduling for app app-20260416210146-0024 with rpId: 0
+26/04/16 21:02:01 INFO Master: 172.19.0.8:59988 got disassociated, removing it.
+26/04/16 21:02:01 INFO Master: 99aa01afe42b:34965 got disassociated, removing it.
+26/04/16 21:02:01 INFO Master: Start scheduling for app app-20260416210146-0023 with rpId: 0
+26/04/16 21:02:01 INFO Master: Start scheduling for app app-20260416210146-0024 with rpId: 0
+26/04/16 21:02:01 WARN Master: Got status update for unknown executor app-20260416210146-0022/0
+26/04/16 21:02:05 INFO Master: Received unregister request from application app-20260416210146-0023
+26/04/16 21:02:05 INFO Master: Removing app app-20260416210146-0023
+26/04/16 21:02:05 INFO Master: Start scheduling for app app-20260416210146-0024 with rpId: 0
+26/04/16 21:02:05 INFO Master: Launching executor app-20260416210146-0024/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:02:05 INFO Master: 172.19.0.8:59990 got disassociated, removing it.
+26/04/16 21:02:05 INFO Master: 99aa01afe42b:42159 got disassociated, removing it.
+26/04/16 21:02:05 INFO Master: Start scheduling for app app-20260416210146-0024 with rpId: 0
+26/04/16 21:02:06 WARN Master: Got status update for unknown executor app-20260416210146-0023/0
+26/04/16 21:02:11 INFO Master: Received unregister request from application app-20260416210146-0024
+26/04/16 21:02:11 INFO Master: Removing app app-20260416210146-0024
+26/04/16 21:02:11 INFO Master: 172.19.0.8:60006 got disassociated, removing it.
+26/04/16 21:02:11 INFO Master: 99aa01afe42b:34969 got disassociated, removing it.
+26/04/16 21:02:11 WARN Master: Got status update for unknown executor app-20260416210146-0024/0
+26/04/16 21:02:14 INFO Master: Registering app LOAD
+26/04/16 21:02:14 INFO Master: Registered app LOAD with ID app-20260416210214-0025
+26/04/16 21:02:14 INFO Master: Start scheduling for app app-20260416210214-0025 with rpId: 0
+26/04/16 21:02:14 INFO Master: Launching executor app-20260416210214-0025/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:02:14 INFO Master: Start scheduling for app app-20260416210214-0025 with rpId: 0
+26/04/16 21:02:17 INFO Master: Received unregister request from application app-20260416210214-0025
+26/04/16 21:02:17 INFO Master: Removing app app-20260416210214-0025
+26/04/16 21:02:17 INFO Master: 172.19.0.8:45106 got disassociated, removing it.
+26/04/16 21:02:17 INFO Master: 99aa01afe42b:46201 got disassociated, removing it.
+26/04/16 21:02:17 WARN Master: Got status update for unknown executor app-20260416210214-0025/0
+26/04/16 21:03:08 INFO Master: Registering app EXTRACT
+26/04/16 21:03:08 INFO Master: Registered app EXTRACT with ID app-20260416210308-0026
+26/04/16 21:03:08 INFO Master: Start scheduling for app app-20260416210308-0026 with rpId: 0
+26/04/16 21:03:08 INFO Master: Launching executor app-20260416210308-0026/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:03:08 INFO Master: Start scheduling for app app-20260416210308-0026 with rpId: 0
+26/04/16 21:03:19 INFO Master: Received unregister request from application app-20260416210308-0026
+26/04/16 21:03:19 INFO Master: Removing app app-20260416210308-0026
+26/04/16 21:03:19 INFO Master: 172.19.0.8:42216 got disassociated, removing it.
+26/04/16 21:03:19 INFO Master: 99aa01afe42b:38769 got disassociated, removing it.
+26/04/16 21:03:19 WARN Master: Got status update for unknown executor app-20260416210308-0026/0
+26/04/16 21:03:24 INFO Master: Registering app TRANSFORM_MYNTRA
+26/04/16 21:03:24 INFO Master: Registered app TRANSFORM_MYNTRA with ID app-20260416210324-0027
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210324-0027 with rpId: 0
+26/04/16 21:03:25 INFO Master: Launching executor app-20260416210324-0027/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:03:25 INFO Master: Registering app TRANSFORM_ZEPTO
+26/04/16 21:03:25 INFO Master: Registered app TRANSFORM_ZEPTO with ID app-20260416210325-0028
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210324-0027 with rpId: 0
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210325-0028 with rpId: 0
+26/04/16 21:03:25 INFO Master: Registering app TRANSFORM_NYKAA
+26/04/16 21:03:25 INFO Master: Registered app TRANSFORM_NYKAA with ID app-20260416210325-0029
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210324-0027 with rpId: 0
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210325-0028 with rpId: 0
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210325-0029 with rpId: 0
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210324-0027 with rpId: 0
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210325-0028 with rpId: 0
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210325-0029 with rpId: 0
+26/04/16 21:03:25 INFO Master: Registering app TRANSFORM_BLINKIT
+26/04/16 21:03:25 INFO Master: Registered app TRANSFORM_BLINKIT with ID app-20260416210325-0030
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210324-0027 with rpId: 0
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210325-0028 with rpId: 0
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210325-0029 with rpId: 0
+26/04/16 21:03:25 INFO Master: Start scheduling for app app-20260416210325-0030 with rpId: 0
+26/04/16 21:03:34 INFO Master: Received unregister request from application app-20260416210324-0027
+26/04/16 21:03:34 INFO Master: Removing app app-20260416210324-0027
+26/04/16 21:03:34 INFO Master: Start scheduling for app app-20260416210325-0028 with rpId: 0
+26/04/16 21:03:34 INFO Master: Launching executor app-20260416210325-0028/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:03:34 INFO Master: Start scheduling for app app-20260416210325-0029 with rpId: 0
+26/04/16 21:03:34 INFO Master: Start scheduling for app app-20260416210325-0030 with rpId: 0
+26/04/16 21:03:34 INFO Master: 172.19.0.8:45142 got disassociated, removing it.
+26/04/16 21:03:34 INFO Master: 99aa01afe42b:40915 got disassociated, removing it.
+26/04/16 21:03:34 INFO Master: Start scheduling for app app-20260416210325-0028 with rpId: 0
+26/04/16 21:03:34 INFO Master: Start scheduling for app app-20260416210325-0029 with rpId: 0
+26/04/16 21:03:34 INFO Master: Start scheduling for app app-20260416210325-0030 with rpId: 0
+26/04/16 21:03:34 WARN Master: Got status update for unknown executor app-20260416210324-0027/0
+26/04/16 21:03:39 INFO Master: Received unregister request from application app-20260416210325-0028
+26/04/16 21:03:39 INFO Master: Removing app app-20260416210325-0028
+26/04/16 21:03:39 INFO Master: Start scheduling for app app-20260416210325-0029 with rpId: 0
+26/04/16 21:03:39 INFO Master: Launching executor app-20260416210325-0029/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:03:39 INFO Master: Start scheduling for app app-20260416210325-0030 with rpId: 0
+26/04/16 21:03:39 INFO Master: 172.19.0.8:45144 got disassociated, removing it.
+26/04/16 21:03:39 INFO Master: 99aa01afe42b:36967 got disassociated, removing it.
+26/04/16 21:03:39 INFO Master: Start scheduling for app app-20260416210325-0029 with rpId: 0
+26/04/16 21:03:39 INFO Master: Start scheduling for app app-20260416210325-0030 with rpId: 0
+26/04/16 21:03:39 WARN Master: Got status update for unknown executor app-20260416210325-0028/0
+26/04/16 21:03:44 INFO Master: Received unregister request from application app-20260416210325-0029
+26/04/16 21:03:44 INFO Master: Removing app app-20260416210325-0029
+26/04/16 21:03:44 INFO Master: Start scheduling for app app-20260416210325-0030 with rpId: 0
+26/04/16 21:03:44 INFO Master: Launching executor app-20260416210325-0030/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:03:44 INFO Master: 172.19.0.8:45154 got disassociated, removing it.
+26/04/16 21:03:44 INFO Master: 99aa01afe42b:38121 got disassociated, removing it.
+26/04/16 21:03:44 INFO Master: Start scheduling for app app-20260416210325-0030 with rpId: 0
+26/04/16 21:03:44 WARN Master: Got status update for unknown executor app-20260416210325-0029/0
+26/04/16 21:03:49 INFO Master: Received unregister request from application app-20260416210325-0030
+26/04/16 21:03:49 INFO Master: Removing app app-20260416210325-0030
+26/04/16 21:03:49 INFO Master: 172.19.0.8:45164 got disassociated, removing it.
+26/04/16 21:03:49 INFO Master: 99aa01afe42b:41643 got disassociated, removing it.
+26/04/16 21:03:49 WARN Master: Got status update for unknown executor app-20260416210325-0030/0
+26/04/16 21:03:52 INFO Master: Registering app LOAD
+26/04/16 21:03:52 INFO Master: Registered app LOAD with ID app-20260416210352-0031
+26/04/16 21:03:52 INFO Master: Start scheduling for app app-20260416210352-0031 with rpId: 0
+26/04/16 21:03:52 INFO Master: Launching executor app-20260416210352-0031/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:03:52 INFO Master: Start scheduling for app app-20260416210352-0031 with rpId: 0
+26/04/16 21:03:59 INFO Master: Received unregister request from application app-20260416210352-0031
+26/04/16 21:03:59 INFO Master: Removing app app-20260416210352-0031
+26/04/16 21:04:00 INFO Master: 172.19.0.8:44222 got disassociated, removing it.
+26/04/16 21:04:00 INFO Master: 99aa01afe42b:36269 got disassociated, removing it.
+26/04/16 21:04:00 WARN Master: Got status update for unknown executor app-20260416210352-0031/0
+26/04/16 21:19:56 INFO Master: Registering app EXTRACT
+26/04/16 21:19:56 INFO Master: Registered app EXTRACT with ID app-20260416211956-0032
+26/04/16 21:19:56 INFO Master: Start scheduling for app app-20260416211956-0032 with rpId: 0
+26/04/16 21:19:56 INFO Master: Launching executor app-20260416211956-0032/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:19:56 INFO Master: Start scheduling for app app-20260416211956-0032 with rpId: 0
+26/04/16 21:20:08 INFO Master: Received unregister request from application app-20260416211956-0032
+26/04/16 21:20:08 INFO Master: Removing app app-20260416211956-0032
+26/04/16 21:20:09 INFO Master: 172.19.0.8:54356 got disassociated, removing it.
+26/04/16 21:20:09 INFO Master: 99aa01afe42b:33059 got disassociated, removing it.
+26/04/16 21:20:09 WARN Master: Got status update for unknown executor app-20260416211956-0032/0
+26/04/16 21:20:15 INFO Master: Registering app TRANSFORM_BLINKIT
+26/04/16 21:20:15 INFO Master: Registered app TRANSFORM_BLINKIT with ID app-20260416212015-0033
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0033 with rpId: 0
+26/04/16 21:20:15 INFO Master: Launching executor app-20260416212015-0033/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:20:15 INFO Master: Registering app TRANSFORM_MYNTRA
+26/04/16 21:20:15 INFO Master: Registered app TRANSFORM_MYNTRA with ID app-20260416212015-0034
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0033 with rpId: 0
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0034 with rpId: 0
+26/04/16 21:20:15 INFO Master: Registering app TRANSFORM_ZEPTO
+26/04/16 21:20:15 INFO Master: Registered app TRANSFORM_ZEPTO with ID app-20260416212015-0035
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0033 with rpId: 0
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0034 with rpId: 0
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0035 with rpId: 0
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0033 with rpId: 0
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0034 with rpId: 0
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0035 with rpId: 0
+26/04/16 21:20:15 INFO Master: Registering app TRANSFORM_NYKAA
+26/04/16 21:20:15 INFO Master: Registered app TRANSFORM_NYKAA with ID app-20260416212015-0036
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0033 with rpId: 0
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0034 with rpId: 0
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0035 with rpId: 0
+26/04/16 21:20:15 INFO Master: Start scheduling for app app-20260416212015-0036 with rpId: 0
+26/04/16 21:20:25 INFO Master: Received unregister request from application app-20260416212015-0033
+26/04/16 21:20:25 INFO Master: Removing app app-20260416212015-0033
+26/04/16 21:20:25 INFO Master: Start scheduling for app app-20260416212015-0034 with rpId: 0
+26/04/16 21:20:25 INFO Master: Launching executor app-20260416212015-0034/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:20:25 INFO Master: Start scheduling for app app-20260416212015-0035 with rpId: 0
+26/04/16 21:20:25 INFO Master: Start scheduling for app app-20260416212015-0036 with rpId: 0
+26/04/16 21:20:26 INFO Master: 172.19.0.8:43844 got disassociated, removing it.
+26/04/16 21:20:26 INFO Master: 99aa01afe42b:36317 got disassociated, removing it.
+26/04/16 21:20:26 INFO Master: Start scheduling for app app-20260416212015-0034 with rpId: 0
+26/04/16 21:20:26 INFO Master: Start scheduling for app app-20260416212015-0035 with rpId: 0
+26/04/16 21:20:26 INFO Master: Start scheduling for app app-20260416212015-0036 with rpId: 0
+26/04/16 21:20:26 WARN Master: Got status update for unknown executor app-20260416212015-0033/0
+26/04/16 21:20:31 INFO Master: Received unregister request from application app-20260416212015-0034
+26/04/16 21:20:31 INFO Master: Removing app app-20260416212015-0034
+26/04/16 21:20:31 INFO Master: Start scheduling for app app-20260416212015-0035 with rpId: 0
+26/04/16 21:20:31 INFO Master: Launching executor app-20260416212015-0035/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:20:31 INFO Master: Start scheduling for app app-20260416212015-0036 with rpId: 0
+26/04/16 21:20:31 INFO Master: 172.19.0.8:43852 got disassociated, removing it.
+26/04/16 21:20:31 INFO Master: 99aa01afe42b:43937 got disassociated, removing it.
+26/04/16 21:20:31 INFO Master: Start scheduling for app app-20260416212015-0035 with rpId: 0
+26/04/16 21:20:31 INFO Master: Start scheduling for app app-20260416212015-0036 with rpId: 0
+26/04/16 21:20:31 WARN Master: Got status update for unknown executor app-20260416212015-0034/0
+26/04/16 21:20:37 INFO Master: Received unregister request from application app-20260416212015-0035
+26/04/16 21:20:37 INFO Master: Removing app app-20260416212015-0035
+26/04/16 21:20:37 INFO Master: Start scheduling for app app-20260416212015-0036 with rpId: 0
+26/04/16 21:20:37 INFO Master: Launching executor app-20260416212015-0036/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:20:37 INFO Master: 172.19.0.8:43854 got disassociated, removing it.
+26/04/16 21:20:37 INFO Master: 99aa01afe42b:43531 got disassociated, removing it.
+26/04/16 21:20:38 WARN Master: Got status update for unknown executor app-20260416212015-0035/0
+26/04/16 21:20:38 INFO Master: Start scheduling for app app-20260416212015-0036 with rpId: 0
+26/04/16 21:20:43 INFO Master: Received unregister request from application app-20260416212015-0036
+26/04/16 21:20:43 INFO Master: Removing app app-20260416212015-0036
+26/04/16 21:20:43 INFO Master: 172.19.0.8:43860 got disassociated, removing it.
+26/04/16 21:20:43 INFO Master: 99aa01afe42b:41209 got disassociated, removing it.
+26/04/16 21:20:43 WARN Master: Got status update for unknown executor app-20260416212015-0036/0
+26/04/16 21:20:48 INFO Master: Registering app LOAD
+26/04/16 21:20:48 INFO Master: Registered app LOAD with ID app-20260416212048-0037
+26/04/16 21:20:48 INFO Master: Start scheduling for app app-20260416212048-0037 with rpId: 0
+26/04/16 21:20:48 INFO Master: Launching executor app-20260416212048-0037/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:20:48 INFO Master: Start scheduling for app app-20260416212048-0037 with rpId: 0
+26/04/16 21:20:55 INFO Master: Received unregister request from application app-20260416212048-0037
+26/04/16 21:20:55 INFO Master: Removing app app-20260416212048-0037
+26/04/16 21:20:55 INFO Master: 172.19.0.8:40850 got disassociated, removing it.
+26/04/16 21:20:55 INFO Master: 99aa01afe42b:42959 got disassociated, removing it.
+26/04/16 21:20:55 WARN Master: Got status update for unknown executor app-20260416212048-0037/0
+26/04/16 21:21:38 INFO Master: Registering app EXTRACT
+26/04/16 21:21:38 INFO Master: Registered app EXTRACT with ID app-20260416212138-0038
+26/04/16 21:21:38 INFO Master: Start scheduling for app app-20260416212138-0038 with rpId: 0
+26/04/16 21:21:38 INFO Master: Launching executor app-20260416212138-0038/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:21:38 INFO Master: Start scheduling for app app-20260416212138-0038 with rpId: 0
+26/04/16 21:21:50 INFO Master: Received unregister request from application app-20260416212138-0038
+26/04/16 21:21:50 INFO Master: Removing app app-20260416212138-0038
+26/04/16 21:21:50 INFO Master: 172.19.0.8:59984 got disassociated, removing it.
+26/04/16 21:21:50 INFO Master: 99aa01afe42b:43947 got disassociated, removing it.
+26/04/16 21:21:51 WARN Master: Got status update for unknown executor app-20260416212138-0038/0
+26/04/16 21:21:57 INFO Master: Registering app TRANSFORM_ZEPTO
+26/04/16 21:21:57 INFO Master: Registered app TRANSFORM_ZEPTO with ID app-20260416212157-0039
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0039 with rpId: 0
+26/04/16 21:21:57 INFO Master: Launching executor app-20260416212157-0039/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:21:57 INFO Master: Registering app TRANSFORM_NYKAA
+26/04/16 21:21:57 INFO Master: Registered app TRANSFORM_NYKAA with ID app-20260416212157-0040
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0039 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0040 with rpId: 0
+26/04/16 21:21:57 INFO Master: Registering app TRANSFORM_BLINKIT
+26/04/16 21:21:57 INFO Master: Registered app TRANSFORM_BLINKIT with ID app-20260416212157-0041
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0039 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0040 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0041 with rpId: 0
+26/04/16 21:21:57 INFO Master: Registering app TRANSFORM_MYNTRA
+26/04/16 21:21:57 INFO Master: Registered app TRANSFORM_MYNTRA with ID app-20260416212157-0042
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0039 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0040 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0041 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0042 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0039 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0040 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0041 with rpId: 0
+26/04/16 21:21:57 INFO Master: Start scheduling for app app-20260416212157-0042 with rpId: 0
+26/04/16 21:22:06 INFO Master: Received unregister request from application app-20260416212157-0039
+26/04/16 21:22:06 INFO Master: Removing app app-20260416212157-0039
+26/04/16 21:22:06 INFO Master: Start scheduling for app app-20260416212157-0040 with rpId: 0
+26/04/16 21:22:06 INFO Master: Launching executor app-20260416212157-0040/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:22:06 INFO Master: Start scheduling for app app-20260416212157-0041 with rpId: 0
+26/04/16 21:22:06 INFO Master: Start scheduling for app app-20260416212157-0042 with rpId: 0
+26/04/16 21:22:06 INFO Master: 172.19.0.8:41184 got disassociated, removing it.
+26/04/16 21:22:06 INFO Master: 99aa01afe42b:42017 got disassociated, removing it.
+26/04/16 21:22:06 INFO Master: Start scheduling for app app-20260416212157-0040 with rpId: 0
+26/04/16 21:22:06 INFO Master: Start scheduling for app app-20260416212157-0041 with rpId: 0
+26/04/16 21:22:06 INFO Master: Start scheduling for app app-20260416212157-0042 with rpId: 0
+26/04/16 21:22:06 WARN Master: Got status update for unknown executor app-20260416212157-0039/0
+26/04/16 21:22:12 INFO Master: Received unregister request from application app-20260416212157-0040
+26/04/16 21:22:12 INFO Master: Removing app app-20260416212157-0040
+26/04/16 21:22:12 INFO Master: Start scheduling for app app-20260416212157-0041 with rpId: 0
+26/04/16 21:22:12 INFO Master: Launching executor app-20260416212157-0041/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:22:12 INFO Master: Start scheduling for app app-20260416212157-0042 with rpId: 0
+26/04/16 21:22:12 INFO Master: 172.19.0.8:41192 got disassociated, removing it.
+26/04/16 21:22:12 INFO Master: 99aa01afe42b:45905 got disassociated, removing it.
+26/04/16 21:22:12 INFO Master: Start scheduling for app app-20260416212157-0041 with rpId: 0
+26/04/16 21:22:12 INFO Master: Start scheduling for app app-20260416212157-0042 with rpId: 0
+26/04/16 21:22:12 WARN Master: Got status update for unknown executor app-20260416212157-0040/0
+26/04/16 21:22:17 INFO Master: Received unregister request from application app-20260416212157-0041
+26/04/16 21:22:17 INFO Master: Removing app app-20260416212157-0041
+26/04/16 21:22:17 INFO Master: Start scheduling for app app-20260416212157-0042 with rpId: 0
+26/04/16 21:22:17 INFO Master: Launching executor app-20260416212157-0042/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:22:17 INFO Master: 172.19.0.8:41206 got disassociated, removing it.
+26/04/16 21:22:17 INFO Master: 99aa01afe42b:46117 got disassociated, removing it.
+26/04/16 21:22:17 INFO Master: Start scheduling for app app-20260416212157-0042 with rpId: 0
+26/04/16 21:22:17 WARN Master: Got status update for unknown executor app-20260416212157-0041/0
+26/04/16 21:22:22 INFO Master: Received unregister request from application app-20260416212157-0042
+26/04/16 21:22:22 INFO Master: Removing app app-20260416212157-0042
+26/04/16 21:22:22 INFO Master: 172.19.0.8:41212 got disassociated, removing it.
+26/04/16 21:22:22 INFO Master: 99aa01afe42b:35365 got disassociated, removing it.
+26/04/16 21:22:22 WARN Master: Got status update for unknown executor app-20260416212157-0042/0
+26/04/16 21:22:26 INFO Master: Registering app LOAD
+26/04/16 21:22:26 INFO Master: Registered app LOAD with ID app-20260416212226-0043
+26/04/16 21:22:26 INFO Master: Start scheduling for app app-20260416212226-0043 with rpId: 0
+26/04/16 21:22:26 INFO Master: Launching executor app-20260416212226-0043/0 on worker worker-20260416193352-172.19.0.3-36805
+26/04/16 21:22:26 INFO Master: Start scheduling for app app-20260416212226-0043 with rpId: 0
+26/04/16 21:22:33 INFO Master: Received unregister request from application app-20260416212226-0043
+26/04/16 21:22:33 INFO Master: Removing app app-20260416212226-0043
+26/04/16 21:22:33 INFO Master: 172.19.0.8:38582 got disassociated, removing it.
+26/04/16 21:22:33 INFO Master: 99aa01afe42b:33405 got disassociated, removing it.
+26/04/16 21:22:33 WARN Master: Got status update for unknown executor app-20260416212226-0043/0

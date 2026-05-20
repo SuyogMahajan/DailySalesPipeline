@@ -1,0 +1,21 @@
+Blinkit
+Renamed columns (item_id → product_identifier, qty_sold, mrp)
+Casted data types (int → string for item_id)
+Treated mrp as total order price
+
+Zepto
+Removed records with qty_sold = 0 or mrp = 0
+renamed product_identifier
+mrp represents per-unit price (not total)
+
+Nykaa
+Handled large values in qty_sold and mrp
+Ensured correct data types
+Treated mrp as total order price
+
+Myntra
+Converted date yyyyMMdd → yyyy-MM-dd
+Renamed columns (style_id → product_identifier)
+Used mrp_revenue as mrp
+Casted data types
+mrp is total order price

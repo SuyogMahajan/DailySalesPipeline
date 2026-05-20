@@ -1,0 +1,688 @@
+/opt/spark/bin/load-spark-env.sh: line 68: ps: command not found
+Spark Command: /usr/lib/jvm/java-17-openjdk-amd64/bin/java -cp /opt/spark/conf/:/opt/spark/jars/* -Xmx1g org.apache.spark.deploy.worker.Worker --webui-port 8081 spark://spark-master:7077
+========================================
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/04/16 19:33:50 INFO Worker: Started daemon with process name: 15@de6d71ef2105
+26/04/16 19:33:50 INFO SignalUtils: Registering signal handler for TERM
+26/04/16 19:33:50 INFO SignalUtils: Registering signal handler for HUP
+26/04/16 19:33:50 INFO SignalUtils: Registering signal handler for INT
+26/04/16 19:33:51 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/04/16 19:33:51 INFO SecurityManager: Changing view acls to: root
+26/04/16 19:33:51 INFO SecurityManager: Changing modify acls to: root
+26/04/16 19:33:51 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 19:33:51 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 19:33:51 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 19:33:52 INFO Utils: Successfully started service 'sparkWorker' on port 36805.
+26/04/16 19:33:52 INFO Worker: Worker decommissioning not enabled.
+26/04/16 19:33:52 INFO Worker: Starting Spark worker 172.19.0.3:36805 with 20 cores, 6.6 GiB RAM
+26/04/16 19:33:52 INFO Worker: Running Spark version 3.5.0
+26/04/16 19:33:52 INFO Worker: Spark home: /opt/spark
+26/04/16 19:33:52 INFO ResourceUtils: ==============================================================
+26/04/16 19:33:52 INFO ResourceUtils: No custom resources configured for spark.worker.
+26/04/16 19:33:52 INFO ResourceUtils: ==============================================================
+26/04/16 19:33:52 INFO JettyUtils: Start Jetty 0.0.0.0:8081 for WorkerUI
+26/04/16 19:33:52 INFO Utils: Successfully started service 'WorkerUI' on port 8081.
+26/04/16 19:33:52 INFO WorkerWebUI: Bound WorkerWebUI to 0.0.0.0, and started at http://de6d71ef2105:8081
+26/04/16 19:33:52 INFO Worker: Connecting to master spark-master:7077...
+26/04/16 19:33:52 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.6:7077 after 32 ms (0 ms spent in bootstraps)
+26/04/16 19:33:53 INFO Worker: Successfully registered with master spark://spark-master:7077
+26/04/16 19:57:15 INFO Worker: Asked to launch executor app-20260416195715-0000/0 for EXTRACT
+26/04/16 19:57:15 INFO SecurityManager: Changing view acls to: root
+26/04/16 19:57:15 INFO SecurityManager: Changing modify acls to: root
+26/04/16 19:57:15 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 19:57:15 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 19:57:15 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 19:57:15 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36119" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:36119" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416195715-0000" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 19:57:16 INFO Worker: Asked to kill executor app-20260416195715-0000/0
+26/04/16 19:57:16 INFO ExecutorRunner: Runner thread for executor app-20260416195715-0000/0 interrupted
+26/04/16 19:57:16 INFO ExecutorRunner: Killing process!
+26/04/16 19:57:16 INFO Worker: Executor app-20260416195715-0000/0 finished with state KILLED exitStatus 143
+26/04/16 19:57:16 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 19:57:16 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416195715-0000, execId=0)
+26/04/16 19:57:16 INFO ExternalShuffleBlockResolver: Application app-20260416195715-0000 removed, cleanupLocalDirs = true
+26/04/16 19:57:16 INFO Worker: Cleaning up local directories for application app-20260416195715-0000
+26/04/16 20:00:17 INFO Worker: Asked to launch executor app-20260416200017-0001/0 for EXTRACT
+26/04/16 20:00:17 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:00:17 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:00:17 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:00:17 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:00:17 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:00:17 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=35011" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:35011" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416200017-0001" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:00:18 INFO Worker: Asked to kill executor app-20260416200017-0001/0
+26/04/16 20:00:18 INFO ExecutorRunner: Runner thread for executor app-20260416200017-0001/0 interrupted
+26/04/16 20:00:18 INFO ExecutorRunner: Killing process!
+26/04/16 20:00:18 INFO Worker: Executor app-20260416200017-0001/0 finished with state KILLED exitStatus 143
+26/04/16 20:00:18 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:00:18 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416200017-0001, execId=0)
+26/04/16 20:00:18 INFO ExternalShuffleBlockResolver: Application app-20260416200017-0001 removed, cleanupLocalDirs = true
+26/04/16 20:00:18 INFO Worker: Cleaning up local directories for application app-20260416200017-0001
+26/04/16 20:01:13 INFO Worker: Asked to launch executor app-20260416200113-0002/0 for EXTRACT
+26/04/16 20:01:13 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:01:13 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:01:13 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:01:13 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:01:13 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:01:13 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=32861" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:32861" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416200113-0002" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:01:14 INFO Worker: Asked to kill executor app-20260416200113-0002/0
+26/04/16 20:01:14 INFO ExecutorRunner: Runner thread for executor app-20260416200113-0002/0 interrupted
+26/04/16 20:01:14 INFO ExecutorRunner: Killing process!
+26/04/16 20:01:14 INFO Worker: Executor app-20260416200113-0002/0 finished with state KILLED exitStatus 143
+26/04/16 20:01:14 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:01:14 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416200113-0002, execId=0)
+26/04/16 20:01:14 INFO ExternalShuffleBlockResolver: Application app-20260416200113-0002 removed, cleanupLocalDirs = true
+26/04/16 20:01:14 INFO Worker: Cleaning up local directories for application app-20260416200113-0002
+26/04/16 20:04:44 INFO Worker: Asked to launch executor app-20260416200444-0003/0 for EXTRACT
+26/04/16 20:04:44 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:04:44 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:04:44 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:04:44 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:04:44 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:04:44 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=37405" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:37405" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416200444-0003" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:04:51 INFO Worker: Asked to kill executor app-20260416200444-0003/0
+26/04/16 20:04:51 INFO ExecutorRunner: Runner thread for executor app-20260416200444-0003/0 interrupted
+26/04/16 20:04:51 INFO ExecutorRunner: Killing process!
+26/04/16 20:04:51 INFO Worker: Executor app-20260416200444-0003/0 finished with state KILLED exitStatus 143
+26/04/16 20:04:51 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:04:51 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416200444-0003, execId=0)
+26/04/16 20:04:51 INFO ExternalShuffleBlockResolver: Application app-20260416200444-0003 removed, cleanupLocalDirs = true
+26/04/16 20:04:51 INFO Worker: Cleaning up local directories for application app-20260416200444-0003
+26/04/16 20:09:46 INFO Worker: Asked to launch executor app-20260416200945-0004/0 for EXTRACT
+26/04/16 20:09:46 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:09:46 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:09:46 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:09:46 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:09:46 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:09:46 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=43345" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:43345" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416200945-0004" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:09:51 INFO Worker: Asked to kill executor app-20260416200945-0004/0
+26/04/16 20:09:51 INFO ExecutorRunner: Runner thread for executor app-20260416200945-0004/0 interrupted
+26/04/16 20:09:51 INFO ExecutorRunner: Killing process!
+26/04/16 20:09:51 INFO Worker: Executor app-20260416200945-0004/0 finished with state KILLED exitStatus 143
+26/04/16 20:09:51 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:09:51 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416200945-0004, execId=0)
+26/04/16 20:09:51 INFO ExternalShuffleBlockResolver: Application app-20260416200945-0004 removed, cleanupLocalDirs = true
+26/04/16 20:09:51 INFO Worker: Cleaning up local directories for application app-20260416200945-0004
+26/04/16 20:11:34 INFO Worker: Asked to launch executor app-20260416201134-0005/0 for EXTRACT
+26/04/16 20:11:34 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:11:34 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:11:34 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:11:34 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:11:34 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:11:34 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=45807" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:45807" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416201134-0005" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:11:40 INFO Worker: Asked to kill executor app-20260416201134-0005/0
+26/04/16 20:11:40 INFO ExecutorRunner: Runner thread for executor app-20260416201134-0005/0 interrupted
+26/04/16 20:11:40 INFO ExecutorRunner: Killing process!
+26/04/16 20:11:40 INFO Worker: Executor app-20260416201134-0005/0 finished with state KILLED exitStatus 143
+26/04/16 20:11:40 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:11:40 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416201134-0005, execId=0)
+26/04/16 20:11:40 INFO ExternalShuffleBlockResolver: Application app-20260416201134-0005 removed, cleanupLocalDirs = true
+26/04/16 20:11:40 INFO Worker: Cleaning up local directories for application app-20260416201134-0005
+26/04/16 20:13:19 INFO Worker: Asked to launch executor app-20260416201319-0006/0 for EXTRACT
+26/04/16 20:13:19 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:13:19 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:13:19 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:13:19 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:13:19 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:13:19 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=40351" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:40351" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416201319-0006" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:13:26 INFO Worker: Asked to kill executor app-20260416201319-0006/0
+26/04/16 20:13:26 INFO ExecutorRunner: Runner thread for executor app-20260416201319-0006/0 interrupted
+26/04/16 20:13:26 INFO ExecutorRunner: Killing process!
+26/04/16 20:13:26 INFO Worker: Executor app-20260416201319-0006/0 finished with state KILLED exitStatus 143
+26/04/16 20:13:26 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:13:26 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416201319-0006, execId=0)
+26/04/16 20:13:26 INFO Worker: Cleaning up local directories for application app-20260416201319-0006
+26/04/16 20:13:26 INFO ExternalShuffleBlockResolver: Application app-20260416201319-0006 removed, cleanupLocalDirs = true
+26/04/16 20:16:33 INFO Worker: Asked to launch executor app-20260416201633-0007/0 for EXTRACT
+26/04/16 20:16:33 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:16:33 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:16:33 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:16:33 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:16:33 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:16:33 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=34325" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:34325" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416201633-0007" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:16:39 INFO Worker: Asked to kill executor app-20260416201633-0007/0
+26/04/16 20:16:39 INFO ExecutorRunner: Runner thread for executor app-20260416201633-0007/0 interrupted
+26/04/16 20:16:39 INFO ExecutorRunner: Killing process!
+26/04/16 20:16:40 INFO Worker: Executor app-20260416201633-0007/0 finished with state KILLED exitStatus 143
+26/04/16 20:16:40 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:16:40 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416201633-0007, execId=0)
+26/04/16 20:16:40 INFO Worker: Cleaning up local directories for application app-20260416201633-0007
+26/04/16 20:16:40 INFO ExternalShuffleBlockResolver: Application app-20260416201633-0007 removed, cleanupLocalDirs = true
+26/04/16 20:25:07 INFO Worker: Asked to launch executor app-20260416202507-0008/0 for EXTRACT
+26/04/16 20:25:07 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:25:07 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:25:07 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:25:07 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:25:07 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:25:07 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=41817" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:41817" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416202507-0008" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:25:18 INFO Worker: Asked to kill executor app-20260416202507-0008/0
+26/04/16 20:25:18 INFO ExecutorRunner: Runner thread for executor app-20260416202507-0008/0 interrupted
+26/04/16 20:25:18 INFO ExecutorRunner: Killing process!
+26/04/16 20:25:18 INFO Worker: Executor app-20260416202507-0008/0 finished with state KILLED exitStatus 143
+26/04/16 20:25:18 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:25:18 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416202507-0008, execId=0)
+26/04/16 20:25:18 INFO ExternalShuffleBlockResolver: Application app-20260416202507-0008 removed, cleanupLocalDirs = true
+26/04/16 20:25:18 INFO Worker: Cleaning up local directories for application app-20260416202507-0008
+26/04/16 20:27:40 INFO Worker: Asked to launch executor app-20260416202740-0009/0 for EXTRACT
+26/04/16 20:27:40 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:27:40 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:27:40 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:27:40 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:27:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:27:40 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=33827" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:33827" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416202740-0009" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:27:51 INFO Worker: Asked to kill executor app-20260416202740-0009/0
+26/04/16 20:27:51 INFO ExecutorRunner: Runner thread for executor app-20260416202740-0009/0 interrupted
+26/04/16 20:27:51 INFO ExecutorRunner: Killing process!
+26/04/16 20:27:51 INFO Worker: Executor app-20260416202740-0009/0 finished with state KILLED exitStatus 143
+26/04/16 20:27:51 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:27:51 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416202740-0009, execId=0)
+26/04/16 20:27:51 INFO ExternalShuffleBlockResolver: Application app-20260416202740-0009 removed, cleanupLocalDirs = true
+26/04/16 20:27:51 INFO Worker: Cleaning up local directories for application app-20260416202740-0009
+26/04/16 20:29:32 INFO Worker: Asked to launch executor app-20260416202932-0010/0 for EXTRACT
+26/04/16 20:29:32 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:29:32 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:29:32 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:29:32 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:29:32 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:29:32 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=38453" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:38453" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416202932-0010" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:29:42 INFO Worker: Asked to kill executor app-20260416202932-0010/0
+26/04/16 20:29:42 INFO ExecutorRunner: Runner thread for executor app-20260416202932-0010/0 interrupted
+26/04/16 20:29:42 INFO ExecutorRunner: Killing process!
+26/04/16 20:29:42 INFO Worker: Executor app-20260416202932-0010/0 finished with state KILLED exitStatus 143
+26/04/16 20:29:42 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:29:42 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416202932-0010, execId=0)
+26/04/16 20:29:42 INFO ExternalShuffleBlockResolver: Application app-20260416202932-0010 removed, cleanupLocalDirs = true
+26/04/16 20:29:42 INFO Worker: Cleaning up local directories for application app-20260416202932-0010
+26/04/16 20:30:45 INFO Worker: Asked to launch executor app-20260416203045-0011/0 for EXTRACT
+26/04/16 20:30:45 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:30:45 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:30:45 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:30:45 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:30:45 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:30:45 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=44705" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:44705" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416203045-0011" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:30:56 INFO Worker: Asked to kill executor app-20260416203045-0011/0
+26/04/16 20:30:56 INFO ExecutorRunner: Runner thread for executor app-20260416203045-0011/0 interrupted
+26/04/16 20:30:56 INFO ExecutorRunner: Killing process!
+26/04/16 20:30:56 INFO Worker: Executor app-20260416203045-0011/0 finished with state KILLED exitStatus 143
+26/04/16 20:30:56 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:30:56 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416203045-0011, execId=0)
+26/04/16 20:30:56 INFO ExternalShuffleBlockResolver: Application app-20260416203045-0011 removed, cleanupLocalDirs = true
+26/04/16 20:30:56 INFO Worker: Cleaning up local directories for application app-20260416203045-0011
+26/04/16 20:43:22 INFO Worker: Asked to launch executor app-20260416204322-0012/0 for EXTRACT
+26/04/16 20:43:22 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:43:22 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:43:22 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:43:22 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:43:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:43:22 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=44627" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:44627" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416204322-0012" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:43:34 INFO Worker: Asked to kill executor app-20260416204322-0012/0
+26/04/16 20:43:34 INFO ExecutorRunner: Runner thread for executor app-20260416204322-0012/0 interrupted
+26/04/16 20:43:34 INFO ExecutorRunner: Killing process!
+26/04/16 20:43:34 INFO Worker: Executor app-20260416204322-0012/0 finished with state KILLED exitStatus 143
+26/04/16 20:43:34 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:43:34 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416204322-0012, execId=0)
+26/04/16 20:43:34 INFO ExternalShuffleBlockResolver: Application app-20260416204322-0012 removed, cleanupLocalDirs = true
+26/04/16 20:43:34 INFO Worker: Cleaning up local directories for application app-20260416204322-0012
+26/04/16 20:46:34 INFO Worker: Asked to launch executor app-20260416204634-0013/0 for EXTRACT
+26/04/16 20:46:34 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:46:34 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:46:34 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:46:34 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:46:34 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:46:34 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=42477" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:42477" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416204634-0013" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:46:45 INFO Worker: Asked to kill executor app-20260416204634-0013/0
+26/04/16 20:46:45 INFO ExecutorRunner: Runner thread for executor app-20260416204634-0013/0 interrupted
+26/04/16 20:46:45 INFO ExecutorRunner: Killing process!
+26/04/16 20:46:45 INFO Worker: Executor app-20260416204634-0013/0 finished with state KILLED exitStatus 143
+26/04/16 20:46:45 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:46:45 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416204634-0013, execId=0)
+26/04/16 20:46:45 INFO Worker: Cleaning up local directories for application app-20260416204634-0013
+26/04/16 20:46:45 INFO ExternalShuffleBlockResolver: Application app-20260416204634-0013 removed, cleanupLocalDirs = true
+26/04/16 20:46:49 INFO Worker: Asked to launch executor app-20260416204649-0014/0 for TRANSFORM_BLINKIT
+26/04/16 20:46:49 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:46:49 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:46:49 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:46:49 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:46:49 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:46:49 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36279" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:36279" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416204649-0014" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:46:55 INFO Worker: Asked to kill executor app-20260416204649-0014/0
+26/04/16 20:46:55 INFO ExecutorRunner: Runner thread for executor app-20260416204649-0014/0 interrupted
+26/04/16 20:46:55 INFO ExecutorRunner: Killing process!
+26/04/16 20:46:56 INFO Worker: Executor app-20260416204649-0014/0 finished with state KILLED exitStatus 143
+26/04/16 20:46:56 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:46:56 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416204649-0014, execId=0)
+26/04/16 20:46:56 INFO ExternalShuffleBlockResolver: Application app-20260416204649-0014 removed, cleanupLocalDirs = true
+26/04/16 20:46:56 INFO Worker: Cleaning up local directories for application app-20260416204649-0014
+26/04/16 20:55:44 INFO Worker: Asked to launch executor app-20260416205544-0015/0 for EXTRACT
+26/04/16 20:55:44 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:55:44 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:55:44 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:55:44 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:55:44 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:55:44 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=40197" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:40197" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416205544-0015" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:55:55 INFO Worker: Asked to kill executor app-20260416205544-0015/0
+26/04/16 20:55:55 INFO ExecutorRunner: Runner thread for executor app-20260416205544-0015/0 interrupted
+26/04/16 20:55:55 INFO ExecutorRunner: Killing process!
+26/04/16 20:55:55 INFO Worker: Executor app-20260416205544-0015/0 finished with state KILLED exitStatus 143
+26/04/16 20:55:55 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:55:55 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416205544-0015, execId=0)
+26/04/16 20:55:55 INFO ExternalShuffleBlockResolver: Application app-20260416205544-0015 removed, cleanupLocalDirs = true
+26/04/16 20:55:55 INFO Worker: Cleaning up local directories for application app-20260416205544-0015
+26/04/16 20:56:01 INFO Worker: Asked to launch executor app-20260416205601-0016/0 for TRANSFORM_BLINKIT
+26/04/16 20:56:01 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:56:01 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:56:01 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:56:01 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:56:01 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:56:01 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=45567" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:45567" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416205601-0016" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:56:11 INFO Worker: Asked to kill executor app-20260416205601-0016/0
+26/04/16 20:56:11 INFO ExecutorRunner: Runner thread for executor app-20260416205601-0016/0 interrupted
+26/04/16 20:56:11 INFO ExecutorRunner: Killing process!
+26/04/16 20:56:11 INFO Worker: Asked to launch executor app-20260416205601-0017/0 for TRANSFORM_NYKAA
+26/04/16 20:56:11 INFO Worker: Executor app-20260416205601-0016/0 finished with state KILLED exitStatus 0
+26/04/16 20:56:11 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:56:11 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:56:11 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:56:11 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416205601-0016, execId=0)
+26/04/16 20:56:11 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:56:11 INFO Worker: Cleaning up local directories for application app-20260416205601-0016
+26/04/16 20:56:11 INFO ExternalShuffleBlockResolver: Application app-20260416205601-0016 removed, cleanupLocalDirs = true
+26/04/16 20:56:11 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:56:11 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:56:11 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=44305" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:44305" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416205601-0017" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:56:16 INFO Worker: Asked to kill executor app-20260416205601-0017/0
+26/04/16 20:56:16 INFO ExecutorRunner: Runner thread for executor app-20260416205601-0017/0 interrupted
+26/04/16 20:56:16 INFO ExecutorRunner: Killing process!
+26/04/16 20:56:16 INFO Worker: Asked to launch executor app-20260416205601-0018/0 for TRANSFORM_ZEPTO
+26/04/16 20:56:16 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:56:16 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:56:16 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:56:16 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:56:16 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:56:16 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=33415" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:33415" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416205601-0018" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:56:17 INFO Worker: Executor app-20260416205601-0017/0 finished with state KILLED exitStatus 143
+26/04/16 20:56:17 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:56:17 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416205601-0017, execId=0)
+26/04/16 20:56:17 INFO ExternalShuffleBlockResolver: Application app-20260416205601-0017 removed, cleanupLocalDirs = true
+26/04/16 20:56:17 INFO Worker: Cleaning up local directories for application app-20260416205601-0017
+26/04/16 20:56:22 INFO Worker: Asked to kill executor app-20260416205601-0018/0
+26/04/16 20:56:22 INFO ExecutorRunner: Runner thread for executor app-20260416205601-0018/0 interrupted
+26/04/16 20:56:22 INFO ExecutorRunner: Killing process!
+26/04/16 20:56:22 INFO Worker: Asked to launch executor app-20260416205601-0019/0 for TRANSFORM_MYNTRA
+26/04/16 20:56:22 INFO SecurityManager: Changing view acls to: root
+26/04/16 20:56:22 INFO SecurityManager: Changing modify acls to: root
+26/04/16 20:56:22 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 20:56:22 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 20:56:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 20:56:22 INFO Worker: Executor app-20260416205601-0018/0 finished with state KILLED exitStatus 143
+26/04/16 20:56:22 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:56:22 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416205601-0018, execId=0)
+26/04/16 20:56:22 INFO ExternalShuffleBlockResolver: Application app-20260416205601-0018 removed, cleanupLocalDirs = true
+26/04/16 20:56:22 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=45149" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:45149" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416205601-0019" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 20:56:22 INFO Worker: Cleaning up local directories for application app-20260416205601-0018
+26/04/16 20:56:27 INFO Worker: Asked to kill executor app-20260416205601-0019/0
+26/04/16 20:56:27 INFO ExecutorRunner: Runner thread for executor app-20260416205601-0019/0 interrupted
+26/04/16 20:56:27 INFO ExecutorRunner: Killing process!
+26/04/16 20:56:27 INFO Worker: Executor app-20260416205601-0019/0 finished with state KILLED exitStatus 143
+26/04/16 20:56:27 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 20:56:27 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416205601-0019, execId=0)
+26/04/16 20:56:27 INFO ExternalShuffleBlockResolver: Application app-20260416205601-0019 removed, cleanupLocalDirs = true
+26/04/16 20:56:27 INFO Worker: Cleaning up local directories for application app-20260416205601-0019
+26/04/16 21:01:29 INFO Worker: Asked to launch executor app-20260416210129-0020/0 for EXTRACT
+26/04/16 21:01:29 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:01:29 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:01:29 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:01:29 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:01:29 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:01:29 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=46653" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:46653" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210129-0020" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:01:40 INFO Worker: Asked to kill executor app-20260416210129-0020/0
+26/04/16 21:01:40 INFO ExecutorRunner: Runner thread for executor app-20260416210129-0020/0 interrupted
+26/04/16 21:01:40 INFO ExecutorRunner: Killing process!
+26/04/16 21:01:40 INFO Worker: Executor app-20260416210129-0020/0 finished with state KILLED exitStatus 143
+26/04/16 21:01:40 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:01:40 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210129-0020, execId=0)
+26/04/16 21:01:40 INFO ExternalShuffleBlockResolver: Application app-20260416210129-0020 removed, cleanupLocalDirs = true
+26/04/16 21:01:40 INFO Worker: Cleaning up local directories for application app-20260416210129-0020
+26/04/16 21:01:46 INFO Worker: Asked to launch executor app-20260416210146-0021/0 for TRANSFORM_ZEPTO
+26/04/16 21:01:46 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:01:46 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:01:46 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:01:46 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:01:46 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:01:46 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=38175" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:38175" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210146-0021" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:01:55 INFO Worker: Asked to kill executor app-20260416210146-0021/0
+26/04/16 21:01:55 INFO ExecutorRunner: Runner thread for executor app-20260416210146-0021/0 interrupted
+26/04/16 21:01:55 INFO ExecutorRunner: Killing process!
+26/04/16 21:01:55 INFO Worker: Asked to launch executor app-20260416210146-0022/0 for TRANSFORM_NYKAA
+26/04/16 21:01:55 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:01:55 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:01:55 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:01:55 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:01:55 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:01:56 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=34965" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:34965" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210146-0022" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:01:56 INFO Worker: Executor app-20260416210146-0021/0 finished with state KILLED exitStatus 143
+26/04/16 21:01:56 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:01:56 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210146-0021, execId=0)
+26/04/16 21:01:56 INFO Worker: Cleaning up local directories for application app-20260416210146-0021
+26/04/16 21:01:56 INFO ExternalShuffleBlockResolver: Application app-20260416210146-0021 removed, cleanupLocalDirs = true
+26/04/16 21:02:01 INFO Worker: Asked to kill executor app-20260416210146-0022/0
+26/04/16 21:02:01 INFO ExecutorRunner: Runner thread for executor app-20260416210146-0022/0 interrupted
+26/04/16 21:02:01 INFO ExecutorRunner: Killing process!
+26/04/16 21:02:01 INFO Worker: Asked to launch executor app-20260416210146-0023/0 for TRANSFORM_BLINKIT
+26/04/16 21:02:01 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:02:01 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:02:01 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:02:01 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:02:01 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:02:01 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=42159" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:42159" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210146-0023" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:02:01 INFO Worker: Executor app-20260416210146-0022/0 finished with state KILLED exitStatus 143
+26/04/16 21:02:01 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:02:01 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210146-0022, execId=0)
+26/04/16 21:02:01 INFO ExternalShuffleBlockResolver: Application app-20260416210146-0022 removed, cleanupLocalDirs = true
+26/04/16 21:02:01 INFO Worker: Cleaning up local directories for application app-20260416210146-0022
+26/04/16 21:02:05 INFO Worker: Asked to kill executor app-20260416210146-0023/0
+26/04/16 21:02:05 INFO ExecutorRunner: Runner thread for executor app-20260416210146-0023/0 interrupted
+26/04/16 21:02:05 INFO ExecutorRunner: Killing process!
+26/04/16 21:02:05 INFO Worker: Asked to launch executor app-20260416210146-0024/0 for TRANSFORM_MYNTRA
+26/04/16 21:02:05 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:02:05 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:02:05 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:02:05 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:02:05 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:02:05 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=34969" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:34969" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210146-0024" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:02:06 INFO Worker: Executor app-20260416210146-0023/0 finished with state KILLED exitStatus 143
+26/04/16 21:02:06 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:02:06 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210146-0023, execId=0)
+26/04/16 21:02:06 INFO ExternalShuffleBlockResolver: Application app-20260416210146-0023 removed, cleanupLocalDirs = true
+26/04/16 21:02:06 INFO Worker: Cleaning up local directories for application app-20260416210146-0023
+26/04/16 21:02:11 INFO Worker: Asked to kill executor app-20260416210146-0024/0
+26/04/16 21:02:11 INFO ExecutorRunner: Runner thread for executor app-20260416210146-0024/0 interrupted
+26/04/16 21:02:11 INFO ExecutorRunner: Killing process!
+26/04/16 21:02:11 INFO Worker: Executor app-20260416210146-0024/0 finished with state KILLED exitStatus 143
+26/04/16 21:02:11 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:02:11 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210146-0024, execId=0)
+26/04/16 21:02:11 INFO ExternalShuffleBlockResolver: Application app-20260416210146-0024 removed, cleanupLocalDirs = true
+26/04/16 21:02:11 INFO Worker: Cleaning up local directories for application app-20260416210146-0024
+26/04/16 21:02:14 INFO Worker: Asked to launch executor app-20260416210214-0025/0 for LOAD
+26/04/16 21:02:14 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:02:14 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:02:14 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:02:14 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:02:14 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:02:14 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=46201" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:46201" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210214-0025" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:02:17 INFO Worker: Asked to kill executor app-20260416210214-0025/0
+26/04/16 21:02:17 INFO ExecutorRunner: Runner thread for executor app-20260416210214-0025/0 interrupted
+26/04/16 21:02:17 INFO ExecutorRunner: Killing process!
+26/04/16 21:02:17 INFO Worker: Executor app-20260416210214-0025/0 finished with state KILLED exitStatus 143
+26/04/16 21:02:17 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:02:17 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210214-0025, execId=0)
+26/04/16 21:02:17 INFO ExternalShuffleBlockResolver: Application app-20260416210214-0025 removed, cleanupLocalDirs = true
+26/04/16 21:02:17 INFO Worker: Cleaning up local directories for application app-20260416210214-0025
+26/04/16 21:03:08 INFO Worker: Asked to launch executor app-20260416210308-0026/0 for EXTRACT
+26/04/16 21:03:08 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:03:08 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:03:08 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:03:08 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:03:08 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:03:08 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=38769" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:38769" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210308-0026" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:03:19 INFO Worker: Asked to kill executor app-20260416210308-0026/0
+26/04/16 21:03:19 INFO ExecutorRunner: Runner thread for executor app-20260416210308-0026/0 interrupted
+26/04/16 21:03:19 INFO ExecutorRunner: Killing process!
+26/04/16 21:03:19 INFO Worker: Executor app-20260416210308-0026/0 finished with state KILLED exitStatus 143
+26/04/16 21:03:19 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:03:19 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210308-0026, execId=0)
+26/04/16 21:03:19 INFO ExternalShuffleBlockResolver: Application app-20260416210308-0026 removed, cleanupLocalDirs = true
+26/04/16 21:03:19 INFO Worker: Cleaning up local directories for application app-20260416210308-0026
+26/04/16 21:03:25 INFO Worker: Asked to launch executor app-20260416210324-0027/0 for TRANSFORM_MYNTRA
+26/04/16 21:03:25 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:03:25 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:03:25 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:03:25 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:03:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:03:25 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=40915" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:40915" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210324-0027" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:03:34 INFO Worker: Asked to kill executor app-20260416210324-0027/0
+26/04/16 21:03:34 INFO ExecutorRunner: Runner thread for executor app-20260416210324-0027/0 interrupted
+26/04/16 21:03:34 INFO ExecutorRunner: Killing process!
+26/04/16 21:03:34 INFO Worker: Asked to launch executor app-20260416210325-0028/0 for TRANSFORM_ZEPTO
+26/04/16 21:03:34 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:03:34 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:03:34 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:03:34 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:03:34 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:03:34 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36967" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:36967" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210325-0028" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:03:34 INFO Worker: Executor app-20260416210324-0027/0 finished with state KILLED exitStatus 143
+26/04/16 21:03:34 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:03:34 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210324-0027, execId=0)
+26/04/16 21:03:34 INFO Worker: Cleaning up local directories for application app-20260416210324-0027
+26/04/16 21:03:34 INFO ExternalShuffleBlockResolver: Application app-20260416210324-0027 removed, cleanupLocalDirs = true
+26/04/16 21:03:39 INFO Worker: Asked to kill executor app-20260416210325-0028/0
+26/04/16 21:03:39 INFO ExecutorRunner: Runner thread for executor app-20260416210325-0028/0 interrupted
+26/04/16 21:03:39 INFO ExecutorRunner: Killing process!
+26/04/16 21:03:39 INFO Worker: Asked to launch executor app-20260416210325-0029/0 for TRANSFORM_NYKAA
+26/04/16 21:03:39 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:03:39 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:03:39 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:03:39 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:03:39 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:03:39 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=38121" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:38121" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210325-0029" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:03:39 INFO Worker: Executor app-20260416210325-0028/0 finished with state KILLED exitStatus 143
+26/04/16 21:03:39 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:03:39 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210325-0028, execId=0)
+26/04/16 21:03:39 INFO ExternalShuffleBlockResolver: Application app-20260416210325-0028 removed, cleanupLocalDirs = true
+26/04/16 21:03:39 INFO Worker: Cleaning up local directories for application app-20260416210325-0028
+26/04/16 21:03:44 INFO Worker: Asked to kill executor app-20260416210325-0029/0
+26/04/16 21:03:44 INFO ExecutorRunner: Runner thread for executor app-20260416210325-0029/0 interrupted
+26/04/16 21:03:44 INFO ExecutorRunner: Killing process!
+26/04/16 21:03:44 INFO Worker: Asked to launch executor app-20260416210325-0030/0 for TRANSFORM_BLINKIT
+26/04/16 21:03:44 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:03:44 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:03:44 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:03:44 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:03:44 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:03:44 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=41643" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:41643" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210325-0030" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:03:44 INFO Worker: Executor app-20260416210325-0029/0 finished with state KILLED exitStatus 143
+26/04/16 21:03:44 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:03:44 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210325-0029, execId=0)
+26/04/16 21:03:44 INFO ExternalShuffleBlockResolver: Application app-20260416210325-0029 removed, cleanupLocalDirs = true
+26/04/16 21:03:44 INFO Worker: Cleaning up local directories for application app-20260416210325-0029
+26/04/16 21:03:49 INFO Worker: Asked to kill executor app-20260416210325-0030/0
+26/04/16 21:03:49 INFO ExecutorRunner: Runner thread for executor app-20260416210325-0030/0 interrupted
+26/04/16 21:03:49 INFO ExecutorRunner: Killing process!
+26/04/16 21:03:49 INFO Worker: Executor app-20260416210325-0030/0 finished with state KILLED exitStatus 143
+26/04/16 21:03:49 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:03:49 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210325-0030, execId=0)
+26/04/16 21:03:49 INFO ExternalShuffleBlockResolver: Application app-20260416210325-0030 removed, cleanupLocalDirs = true
+26/04/16 21:03:49 INFO Worker: Cleaning up local directories for application app-20260416210325-0030
+26/04/16 21:03:52 INFO Worker: Asked to launch executor app-20260416210352-0031/0 for LOAD
+26/04/16 21:03:52 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:03:52 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:03:52 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:03:52 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:03:52 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:03:52 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36269" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:36269" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416210352-0031" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:03:59 INFO Worker: Asked to kill executor app-20260416210352-0031/0
+26/04/16 21:03:59 INFO ExecutorRunner: Runner thread for executor app-20260416210352-0031/0 interrupted
+26/04/16 21:03:59 INFO ExecutorRunner: Killing process!
+26/04/16 21:04:00 INFO Worker: Executor app-20260416210352-0031/0 finished with state KILLED exitStatus 143
+26/04/16 21:04:00 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:04:00 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416210352-0031, execId=0)
+26/04/16 21:04:00 INFO ExternalShuffleBlockResolver: Application app-20260416210352-0031 removed, cleanupLocalDirs = true
+26/04/16 21:04:00 INFO Worker: Cleaning up local directories for application app-20260416210352-0031
+26/04/16 21:19:56 INFO Worker: Asked to launch executor app-20260416211956-0032/0 for EXTRACT
+26/04/16 21:19:56 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:19:56 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:19:56 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:19:56 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:19:56 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:19:56 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=33059" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:33059" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416211956-0032" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:20:08 INFO Worker: Asked to kill executor app-20260416211956-0032/0
+26/04/16 21:20:08 INFO ExecutorRunner: Runner thread for executor app-20260416211956-0032/0 interrupted
+26/04/16 21:20:08 INFO ExecutorRunner: Killing process!
+26/04/16 21:20:09 INFO Worker: Executor app-20260416211956-0032/0 finished with state KILLED exitStatus 143
+26/04/16 21:20:09 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:20:09 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416211956-0032, execId=0)
+26/04/16 21:20:09 INFO ExternalShuffleBlockResolver: Application app-20260416211956-0032 removed, cleanupLocalDirs = true
+26/04/16 21:20:09 INFO Worker: Cleaning up local directories for application app-20260416211956-0032
+26/04/16 21:20:15 INFO Worker: Asked to launch executor app-20260416212015-0033/0 for TRANSFORM_BLINKIT
+26/04/16 21:20:15 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:20:15 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:20:15 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:20:15 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:20:15 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:20:15 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=36317" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:36317" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212015-0033" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:20:25 INFO Worker: Asked to kill executor app-20260416212015-0033/0
+26/04/16 21:20:25 INFO ExecutorRunner: Runner thread for executor app-20260416212015-0033/0 interrupted
+26/04/16 21:20:25 INFO ExecutorRunner: Killing process!
+26/04/16 21:20:25 INFO Worker: Asked to launch executor app-20260416212015-0034/0 for TRANSFORM_MYNTRA
+26/04/16 21:20:25 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:20:25 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:20:25 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:20:25 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:20:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:20:26 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=43937" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:43937" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212015-0034" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:20:26 INFO Worker: Executor app-20260416212015-0033/0 finished with state KILLED exitStatus 143
+26/04/16 21:20:26 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:20:26 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212015-0033, execId=0)
+26/04/16 21:20:26 INFO ExternalShuffleBlockResolver: Application app-20260416212015-0033 removed, cleanupLocalDirs = true
+26/04/16 21:20:26 INFO Worker: Cleaning up local directories for application app-20260416212015-0033
+26/04/16 21:20:31 INFO Worker: Asked to kill executor app-20260416212015-0034/0
+26/04/16 21:20:31 INFO ExecutorRunner: Runner thread for executor app-20260416212015-0034/0 interrupted
+26/04/16 21:20:31 INFO ExecutorRunner: Killing process!
+26/04/16 21:20:31 INFO Worker: Asked to launch executor app-20260416212015-0035/0 for TRANSFORM_ZEPTO
+26/04/16 21:20:31 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:20:31 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:20:31 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:20:31 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:20:31 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:20:31 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=43531" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:43531" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212015-0035" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:20:31 INFO Worker: Executor app-20260416212015-0034/0 finished with state KILLED exitStatus 143
+26/04/16 21:20:31 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:20:31 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212015-0034, execId=0)
+26/04/16 21:20:31 INFO Worker: Cleaning up local directories for application app-20260416212015-0034
+26/04/16 21:20:31 INFO ExternalShuffleBlockResolver: Application app-20260416212015-0034 removed, cleanupLocalDirs = true
+26/04/16 21:20:37 INFO Worker: Asked to kill executor app-20260416212015-0035/0
+26/04/16 21:20:37 INFO ExecutorRunner: Runner thread for executor app-20260416212015-0035/0 interrupted
+26/04/16 21:20:37 INFO ExecutorRunner: Killing process!
+26/04/16 21:20:37 INFO Worker: Asked to launch executor app-20260416212015-0036/0 for TRANSFORM_NYKAA
+26/04/16 21:20:37 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:20:37 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:20:37 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:20:37 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:20:37 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:20:38 INFO Worker: Executor app-20260416212015-0035/0 finished with state KILLED exitStatus 143
+26/04/16 21:20:38 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:20:38 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212015-0035, execId=0)
+26/04/16 21:20:38 INFO ExternalShuffleBlockResolver: Application app-20260416212015-0035 removed, cleanupLocalDirs = true
+26/04/16 21:20:38 INFO Worker: Cleaning up local directories for application app-20260416212015-0035
+26/04/16 21:20:38 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=41209" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:41209" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212015-0036" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:20:43 INFO Worker: Asked to kill executor app-20260416212015-0036/0
+26/04/16 21:20:43 INFO ExecutorRunner: Runner thread for executor app-20260416212015-0036/0 interrupted
+26/04/16 21:20:43 INFO ExecutorRunner: Killing process!
+26/04/16 21:20:43 INFO Worker: Executor app-20260416212015-0036/0 finished with state KILLED exitStatus 143
+26/04/16 21:20:43 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:20:43 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212015-0036, execId=0)
+26/04/16 21:20:43 INFO ExternalShuffleBlockResolver: Application app-20260416212015-0036 removed, cleanupLocalDirs = true
+26/04/16 21:20:43 INFO Worker: Cleaning up local directories for application app-20260416212015-0036
+26/04/16 21:20:48 INFO Worker: Asked to launch executor app-20260416212048-0037/0 for LOAD
+26/04/16 21:20:48 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:20:48 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:20:48 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:20:48 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:20:48 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:20:48 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=42959" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:42959" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212048-0037" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:20:55 INFO Worker: Asked to kill executor app-20260416212048-0037/0
+26/04/16 21:20:55 INFO ExecutorRunner: Runner thread for executor app-20260416212048-0037/0 interrupted
+26/04/16 21:20:55 INFO ExecutorRunner: Killing process!
+26/04/16 21:20:55 INFO Worker: Executor app-20260416212048-0037/0 finished with state KILLED exitStatus 143
+26/04/16 21:20:55 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:20:55 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212048-0037, execId=0)
+26/04/16 21:20:55 INFO ExternalShuffleBlockResolver: Application app-20260416212048-0037 removed, cleanupLocalDirs = true
+26/04/16 21:20:55 INFO Worker: Cleaning up local directories for application app-20260416212048-0037
+26/04/16 21:21:38 INFO Worker: Asked to launch executor app-20260416212138-0038/0 for EXTRACT
+26/04/16 21:21:38 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:21:38 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:21:38 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:21:38 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:21:38 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:21:38 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=43947" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:43947" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212138-0038" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:21:50 INFO Worker: Asked to kill executor app-20260416212138-0038/0
+26/04/16 21:21:50 INFO ExecutorRunner: Runner thread for executor app-20260416212138-0038/0 interrupted
+26/04/16 21:21:50 INFO ExecutorRunner: Killing process!
+26/04/16 21:21:51 INFO Worker: Executor app-20260416212138-0038/0 finished with state KILLED exitStatus 143
+26/04/16 21:21:51 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:21:51 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212138-0038, execId=0)
+26/04/16 21:21:51 INFO ExternalShuffleBlockResolver: Application app-20260416212138-0038 removed, cleanupLocalDirs = true
+26/04/16 21:21:51 INFO Worker: Cleaning up local directories for application app-20260416212138-0038
+26/04/16 21:21:57 INFO Worker: Asked to launch executor app-20260416212157-0039/0 for TRANSFORM_ZEPTO
+26/04/16 21:21:57 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:21:57 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:21:57 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:21:57 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:21:57 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:21:57 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=42017" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:42017" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212157-0039" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:22:06 INFO Worker: Asked to kill executor app-20260416212157-0039/0
+26/04/16 21:22:06 INFO ExecutorRunner: Runner thread for executor app-20260416212157-0039/0 interrupted
+26/04/16 21:22:06 INFO ExecutorRunner: Killing process!
+26/04/16 21:22:06 INFO Worker: Asked to launch executor app-20260416212157-0040/0 for TRANSFORM_NYKAA
+26/04/16 21:22:06 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:22:06 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:22:06 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:22:06 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:22:06 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:22:06 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=45905" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:45905" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212157-0040" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:22:06 INFO Worker: Executor app-20260416212157-0039/0 finished with state KILLED exitStatus 143
+26/04/16 21:22:06 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:22:06 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212157-0039, execId=0)
+26/04/16 21:22:06 INFO ExternalShuffleBlockResolver: Application app-20260416212157-0039 removed, cleanupLocalDirs = true
+26/04/16 21:22:06 INFO Worker: Cleaning up local directories for application app-20260416212157-0039
+26/04/16 21:22:12 INFO Worker: Asked to kill executor app-20260416212157-0040/0
+26/04/16 21:22:12 INFO ExecutorRunner: Runner thread for executor app-20260416212157-0040/0 interrupted
+26/04/16 21:22:12 INFO ExecutorRunner: Killing process!
+26/04/16 21:22:12 INFO Worker: Asked to launch executor app-20260416212157-0041/0 for TRANSFORM_BLINKIT
+26/04/16 21:22:12 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:22:12 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:22:12 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:22:12 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:22:12 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:22:12 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=46117" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:46117" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212157-0041" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:22:12 INFO Worker: Executor app-20260416212157-0040/0 finished with state KILLED exitStatus 143
+26/04/16 21:22:12 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:22:12 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212157-0040, execId=0)
+26/04/16 21:22:12 INFO Worker: Cleaning up local directories for application app-20260416212157-0040
+26/04/16 21:22:12 INFO ExternalShuffleBlockResolver: Application app-20260416212157-0040 removed, cleanupLocalDirs = true
+26/04/16 21:22:17 INFO Worker: Asked to kill executor app-20260416212157-0041/0
+26/04/16 21:22:17 INFO ExecutorRunner: Runner thread for executor app-20260416212157-0041/0 interrupted
+26/04/16 21:22:17 INFO ExecutorRunner: Killing process!
+26/04/16 21:22:17 INFO Worker: Asked to launch executor app-20260416212157-0042/0 for TRANSFORM_MYNTRA
+26/04/16 21:22:17 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:22:17 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:22:17 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:22:17 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:22:17 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:22:17 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=35365" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:35365" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212157-0042" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:22:17 INFO Worker: Executor app-20260416212157-0041/0 finished with state KILLED exitStatus 143
+26/04/16 21:22:17 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:22:17 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212157-0041, execId=0)
+26/04/16 21:22:17 INFO ExternalShuffleBlockResolver: Application app-20260416212157-0041 removed, cleanupLocalDirs = true
+26/04/16 21:22:17 INFO Worker: Cleaning up local directories for application app-20260416212157-0041
+26/04/16 21:22:22 INFO Worker: Asked to kill executor app-20260416212157-0042/0
+26/04/16 21:22:22 INFO ExecutorRunner: Runner thread for executor app-20260416212157-0042/0 interrupted
+26/04/16 21:22:22 INFO ExecutorRunner: Killing process!
+26/04/16 21:22:22 INFO Worker: Executor app-20260416212157-0042/0 finished with state KILLED exitStatus 143
+26/04/16 21:22:22 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:22:22 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212157-0042, execId=0)
+26/04/16 21:22:22 INFO Worker: Cleaning up local directories for application app-20260416212157-0042
+26/04/16 21:22:22 INFO ExternalShuffleBlockResolver: Application app-20260416212157-0042 removed, cleanupLocalDirs = true
+26/04/16 21:22:26 INFO Worker: Asked to launch executor app-20260416212226-0043/0 for LOAD
+26/04/16 21:22:26 INFO SecurityManager: Changing view acls to: root
+26/04/16 21:22:26 INFO SecurityManager: Changing modify acls to: root
+26/04/16 21:22:26 INFO SecurityManager: Changing view acls groups to: 
+26/04/16 21:22:26 INFO SecurityManager: Changing modify acls groups to: 
+26/04/16 21:22:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/04/16 21:22:26 INFO ExecutorRunner: Launch command: "/usr/lib/jvm/java-17-openjdk-amd64/bin/java" "-cp" "/opt/spark/conf/:/opt/spark/jars/*" "-Xmx1024M" "-Dspark.driver.port=33405" "-Djava.net.preferIPv6Addresses=false" "-XX:+IgnoreUnrecognizedVMOptions" "--add-opens=java.base/java.lang=ALL-UNNAMED" "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED" "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED" "--add-opens=java.base/java.io=ALL-UNNAMED" "--add-opens=java.base/java.net=ALL-UNNAMED" "--add-opens=java.base/java.nio=ALL-UNNAMED" "--add-opens=java.base/java.util=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent=ALL-UNNAMED" "--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED" "--add-opens=java.base/sun.nio.ch=ALL-UNNAMED" "--add-opens=java.base/sun.nio.cs=ALL-UNNAMED" "--add-opens=java.base/sun.security.action=ALL-UNNAMED" "--add-opens=java.base/sun.util.calendar=ALL-UNNAMED" "--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED" "-Djdk.reflect.useDirectMethodHandle=false" "org.apache.spark.executor.CoarseGrainedExecutorBackend" "--driver-url" "spark://CoarseGrainedScheduler@99aa01afe42b:33405" "--executor-id" "0" "--hostname" "172.19.0.3" "--cores" "20" "--app-id" "app-20260416212226-0043" "--worker-url" "spark://Worker@172.19.0.3:36805" "--resourceProfileId" "0"
+26/04/16 21:22:33 INFO Worker: Asked to kill executor app-20260416212226-0043/0
+26/04/16 21:22:33 INFO ExecutorRunner: Runner thread for executor app-20260416212226-0043/0 interrupted
+26/04/16 21:22:33 INFO ExecutorRunner: Killing process!
+26/04/16 21:22:33 INFO Worker: Executor app-20260416212226-0043/0 finished with state KILLED exitStatus 143
+26/04/16 21:22:33 INFO ExternalShuffleBlockResolver: Clean up non-shuffle and non-RDD files associated with the finished executor 0
+26/04/16 21:22:33 INFO ExternalShuffleBlockResolver: Executor is not registered (appId=app-20260416212226-0043, execId=0)
+26/04/16 21:22:33 INFO ExternalShuffleBlockResolver: Application app-20260416212226-0043 removed, cleanupLocalDirs = true
+26/04/16 21:22:33 INFO Worker: Cleaning up local directories for application app-20260416212226-0043
