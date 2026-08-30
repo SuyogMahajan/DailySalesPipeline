@@ -1,1 +1,6 @@
-./logs/
+logs/
+*.log
+airflow-webserver.err
+airflow-webserver.out
+spark-logs/
+**/*.log
